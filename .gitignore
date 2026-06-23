@@ -1,0 +1,13 @@
+logs/
+*.log
+.DS_Store
+send_shortcut
+BrowserflowToggle.app/
+BrowserflowOpen.app/
+calibrate.sh
+click_play.py
+setup_button.sh
+com.bettingskolen.browserflow.plist
+*.png
+!assets/play_button.png
+!assets/play_button_detail.png
